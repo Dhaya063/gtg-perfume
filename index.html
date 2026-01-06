@@ -1,154 +1,174 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
   <meta charset="UTF-8">
   <title>GTG Perfumes</title>
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<!-- Icons -->
+  <!-- Icons -->
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
-
+  <!-- Font CDN -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap" rel="stylesheet">
+  <!-- Custom CSS -->
   <link rel="stylesheet" href="css/style.css">
   <link rel="stylesheet" href="css/responsive.css">
 </head>
+
 <body>
-<div class="bg-image" loading="lazy" style="background-image: url('assets/images/background.png');">
-<!-- ================= HEADER ================= -->
-<header class="header">
-  <div class="container header-inner">
-    <div class="logo">GTG</div>
+  <div class="bg-image" loading="lazy" style="background-image: url('assets/images/background.png');">
+    <!-- ================= HEADER ================= -->
+    <header class="header">
+      <div class="container header-inner">
+        <div class="logo">GTG</div>
 
-    <nav class="nav">
-      <ul>
-        <li><a href="#">Home</a></li>
-        <li><a href="#">Shop</a></li>
-        <li><a href="#">Fragrances</a></li>
-        <li><a href="#">About Us</a></li>
-        <li><a href="#">Blog</a></li>
-        <li><a href="#">Contact</a></li>
-      </ul>
-    </nav>
+        <nav class="nav">
+          <ul>
+            <li><a href="#">Home</a></li>
+            <li><a href="#">Shop</a></li>
+            <li><a href="#">Fragrances</a></li>
+            <li><a href="#">About Us</a></li>
+            <li><a href="#">Blog</a></li>
+            <li><a href="#">Contact</a></li>
+          </ul>
+        </nav>
 
-     <div class="header-actions">
-      <i class="fa-solid fa-magnifying-glass nav-icon"></i>
-      <a class="btn btn-primary" href="#">Shop Now</a>
-    </div>
+        <div class="header-actions">
+          <i class="fa-solid fa-magnifying-glass nav-icon"></i>
+          <a class="btn btn-primary" href="#">Shop Now</a>
+        </div>
 
-    <button class="hamburger">
-      <span></span><span></span><span></span>
-    </button>
-  </div>
-</header>
-
-<!-- ================= HERO ================= -->
-<section class="hero">
-  <div class="container hero-grid">
-    <div class="hero-text">
-      <span class="badge">Awarded the best perfume in the world</span>
-      <h1>Live your best life.</h1>
-
-      <div class="hero-stats">
-        <div><strong>10x</strong><span>Power</span></div>
-        <div><strong>9</strong><span>Ingredients</span></div>
-        <div><strong>20K+</strong><span>Happy Customers</span></div>
+        <button class="hamburger">
+          <span></span><span></span><span></span>
+        </button>
       </div>
+    </header>
 
-      <a href="#" class="btn">Shop Now</a>
-    </div>
+    <!-- ================= HERO ================= -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-text">
+          <span class="badge"><i class="fa-solid fa-award" style="margin-right:5px; color: #ffffff;"></i>Awarded the best perfume in the world</span>
+          <h1>Live your best life.</h1>
 
-    <!-- <div class="hero-image">
+          <div class="hero-stats">
+            <div><strong>10x</strong><span>Power</span></div>
+            <div><strong>9</strong><span>Ingredients</span></div>
+            <div><strong>20K+</strong><span>Happy Customers</span></div>
+          </div>
+
+          <a href="#" class="btn">Shop Now</a>
+        </div>
+
+        <!-- <div class="hero-image">
       <img src="assets/images/background.png" alt="" loading="lazy">
     </div> -->
+      </div>
+    </section>
   </div>
-</section>
-</div>
-<!-- ================= PRODUCT ================= -->
-<section class="product">
-  <div class="container product-grid">
+  <!-- ================= PRODUCT ================= -->
+  <section class="product">
+    <div class="container product-grid">
 
-    <!-- Gallery -->
-    <div class="gallery">
-      <img id="mainImage" src="assets/images/product1.png" alt="">
-      <div class="gallery-controls">
-        <button id="prev">‹</button>
-        <button id="next">›</button>
+      <!-- Gallery -->
+      <div class="gallery">
+        <img id="mainImage" src="assets/images/slideshow1.png" alt="">
+        <div class="gallery-controls">
+          <button id="prev">‹</button>
+          <button id="next">›</button>
+        </div>
+        <div class="thumbnails">
+          <img src="assets/images/slideshow2.jpg" data-index="0">
+          <img src="assets/images/slideshow3.jpg" data-index="1">
+          <img src="assets/images/slideshow4.jpg" data-index="2">
+            <img src="assets/images/slideshow5.jpg" data-index="3">
+        </div>
       </div>
-      <div class="thumbnails">
-        <img src="assets/images/product1.png" data-index="0">
-        <img src="assets/images/product2.png" data-index="1">
-        <img src="assets/images/product3.png" data-index="2">
+
+      <!-- Options -->
+      <div class="details">
+        <h2>GTG Perfumes</h2>
+
+        <div class="option">
+          <p>Fragrance</p>
+          <label><input type="radio" name="fragrance" value="original" checked> Original</label>
+          <label><input type="radio" name="fragrance" value="floral"> Floral</label>
+          <label><input type="radio" name="fragrance" value="citrus"> Citrus</label>
+        </div>
+
+        <div class="option">
+          <p>Purchase Type</p>
+          <label><input type="radio" name="plan" value="single" checked> Single</label>
+          <label><input type="radio" name="plan" value="double"> Double</label>
+          <label><input type="radio" name="plan" value="gift"> Gift</label>
+        </div>
+
+        <div class="subscriptions">
+          <div class="subscription active" data-plan="single">Single Subscription Details</div>
+          <div class="subscription" data-plan="double">Double Subscription Details</div>
+          <div class="subscription" data-plan="gift">Gift Subscription Details</div>
+        </div>
+
+        <a id="addToCart" href="#" class="btn">Add to Cart</a>
       </div>
+
     </div>
+  </section>
 
-    <!-- Options -->
-    <div class="details">
-      <h2>GTG Perfumes</h2>
-
-      <div class="option">
-        <p>Fragrance</p>
-        <label><input type="radio" name="fragrance" value="original" checked> Original</label>
-        <label><input type="radio" name="fragrance" value="floral"> Floral</label>
-        <label><input type="radio" name="fragrance" value="citrus"> Citrus</label>
-      </div>
-
-      <div class="option">
-        <p>Purchase Type</p>
-        <label><input type="radio" name="plan" value="single" checked> Single</label>
-        <label><input type="radio" name="plan" value="double"> Double</label>
-        <label><input type="radio" name="plan" value="gift"> Gift</label>
-      </div>
-
-      <div class="subscriptions">
-        <div class="subscription active" data-plan="single">Single Subscription Details</div>
-        <div class="subscription" data-plan="double">Double Subscription Details</div>
-        <div class="subscription" data-plan="gift">Gift Subscription Details</div>
-      </div>
-
-      <a id="addToCart" href="#" class="btn">Add to Cart</a>
+  <!-- ================= STATS ================= -->
+  <section class="stats">
+    <div class="container stats-grid">
+      <div><span data-count="84">0</span>%</div>
+      <div><span data-count="78">0</span>%</div>
+      <div><span data-count="89">0</span>%</div>
+      <div><span data-count="90">0</span>%</div>
     </div>
+  </section>
 
-  </div>
-</section>
+  <!-- ================= TABLE ================= -->
+  <section class="comparison">
+    <div class="container">
+      <table>
+        <thead>
+          <tr>
+            <th>Quality</th>
+            <th>GTG</th>
+            <th>Ace</th>
+            <th>Bella</th>
+            <th>Dlux</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Longevity</td>
+            <td>✔</td>
+            <td>✖</td>
+            <td>✖</td>
+            <td>✖</td>
+          </tr>
+          <tr>
+            <td>Sillage</td>
+            <td>✔</td>
+            <td>✖</td>
+            <td>✖</td>
+            <td>✖</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
 
-<!-- ================= STATS ================= -->
-<section class="stats">
-  <div class="container stats-grid">
-    <div><span data-count="84">0</span>%</div>
-    <div><span data-count="78">0</span>%</div>
-    <div><span data-count="89">0</span>%</div>
-    <div><span data-count="90">0</span>%</div>
-  </div>
-</section>
+  <!-- ================= FOOTER ================= -->
+  <footer class="footer">
+    <p>© GTG Perfumes</p>
+  </footer>
 
-<!-- ================= TABLE ================= -->
-<section class="comparison">
-  <div class="container">
-    <table>
-      <thead>
-        <tr>
-          <th>Quality</th>
-          <th>GTG</th>
-          <th>Ace</th>
-          <th>Bella</th>
-          <th>Dlux</th>
-        </tr>
-      </thead>
-      <tbody>
-        <tr><td>Longevity</td><td>✔</td><td>✖</td><td>✖</td><td>✖</td></tr>
-        <tr><td>Sillage</td><td>✔</td><td>✖</td><td>✖</td><td>✖</td></tr>
-      </tbody>
-    </table>
-  </div>
-</section>
-
-<!-- ================= FOOTER ================= -->
-<footer class="footer">
-  <p>© GTG Perfumes</p>
-</footer>
-
-<script src="js/navbar.js"></script>
-<script src="js/gallery.js"></script>
-<script src="js/product-options.js"></script>
-<script src="js/counter.js"></script>
-<script src="js/main.js"></script>
+  <script src="js/navbar.js"></script>
+  <script src="js/gallery.js"></script>
+  <script src="js/product-options.js"></script>
+  <script src="js/counter.js"></script>
+  <script src="js/main.js"></script>
 </body>
+
 </html>
