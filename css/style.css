@@ -181,10 +181,10 @@ body {
 .main-image {
     /* width: 220px; */
     /* height: auto; */
-     width: 420px;
+    width: 420px;
     height: 600px;
     object-fit: cover;
-     border-radius: 16px;
+    border-radius: 16px;
 }
 
 .nav-btn {
@@ -250,48 +250,50 @@ body {
 /* ===== SUBSCRIPTIONS ===== */
 
 .product-header {
-  max-width: 520px;
-  color: #0f3d2e;
-  font-family: system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+    max-width: 520px;
+    color: #0f3d2e;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
 }
 
 .product-header h1 {
-  font-size: 40px;
-  font-weight: 700;
-  margin-bottom: 8px;
+    font-size: 40px;
+    font-weight: 700;
+    margin-bottom: 8px;
 }
 
 .rating {
-  display: flex;
-  align-items: center;
-  gap: 6px;
-  margin-bottom: 14px;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    margin-bottom: 14px;
 }
 
 .rating i {
-  color: #1db954; /* green stars */
-  font-size: 16px;
+    color: #1db954;
+    /* green stars */
+    font-size: 16px;
 }
 
 .rating-text {
-  margin-left: 6px;
-  font-size: 15px;
-  color: #2b2b2b;
+    margin-left: 6px;
+    font-size: 15px;
+    color: #2b2b2b;
 }
 
 .description {
-  font-size: 16px;
-  line-height: 1.6;
-  color: #1f4d3a;
+    font-size: 16px;
+    line-height: 1.6;
+    color: #1f4d3a;
 }
 
 .subscription-group {
-  display: flex;
-  flex-direction: column;
-  gap: 12px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
 }
 
-.single-group, .double-group{
+.single-group,
+.double-group {
     border: 1px solid #ddd;
 }
 
@@ -313,7 +315,8 @@ body {
     padding: 14px 16px;
     cursor: pointer;
     background: #fff;
-    position: relative; /* REQUIRED */
+    position: relative;
+    /* REQUIRED */
 }
 
 .radio-header::after {
@@ -327,26 +330,158 @@ body {
 }
 
 
-.radio-header-title{
+.radio-header-title {
     flex: 1;
 }
 
 .radio-header input {
-  margin-right: 10px;
+    margin-right: 10px;
 }
 
 .subscription-content {
-  /* background: #f3faf6;
+    /* background: #f3faf6;
   border-radius: 12px; */
-  overflow: hidden;
-  max-height: 0;
-  padding: 0 16px;
-  transition: max-height 0.45s ease, padding 0.35s ease;
+    overflow: hidden;
+    max-height: 0;
+    padding: 0 16px;
+    transition: max-height 0.45s ease, padding 0.35s ease;
 }
 
 .subscription-content.active {
-  max-height: 1000px; /* enough for full UI */
-  padding: 16px;
+    max-height: 1000px;
+    /* enough for full UI */
+    padding: 16px;
+}
+
+.single-subscription, .double-subscription {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+    font-size: 14px;
+}
+
+.section-title {
+    font-weight: 600;
+    color: #2b2b2b;
+}
+
+/* Fragrance Cards */
+.fragrance-options {
+    display: flex;
+    gap: 12px;
+}
+
+/* .fragrance-card {
+  position: relative;
+  flex: 1;
+  border-radius: 12px;
+  background: #f7f7f7;
+  padding: 12px;
+  text-align: center;
+  cursor: pointer;
+} */
+
+.fragrance-card {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    background-color: #F9F9F9;
+    /* align-items: center; */
+    padding: 14px;
+    border: 2px solid #ddd;
+    border-radius: 10px;
+    cursor: pointer;
+    width: 140px;
+    text-align: center;
+    transition: border 0.2s ease;
+}
+
+.fragrance-card input {
+    position: absolute;
+    /* top: 8px; */
+    left: 10px;
+}
+
+.radio-label {
+    margin-left: 20px;
+}
+
+.fragrance-card img {
+    height: 80px;
+    margin: 10px auto;
+}
+
+.fragrance-card p {
+    margin: 0;
+}
+
+.fragrance-card.active {
+    outline: 2px solid #1db954;
+    background: #f3faf6;
+}
+
+.badge {
+    position: absolute;
+    top: -8px;
+    left: 50%;
+    transform: translateX(-50%);
+    background: #0b6b3a;
+    color: #fff;
+    font-size: 10px;
+    padding: 2px 6px;
+    border-radius: 6px;
+}
+
+/* Included Boxes */
+.included-boxes {
+    display: flex;
+    gap: 12px;
+}
+
+.included {
+    flex: 1;
+    border: 1px solid #cfd8d3;
+    border-radius: 10px;
+    padding: 12px;
+}
+
+.included p {
+    margin-bottom: 10px;
+    font-weight: 500;
+}
+
+.included span {
+    color: #0b6b3a;
+    font-weight: 600;
+}
+
+.included img {
+    height: 90px;
+}
+
+.mini-bottles {
+    display: flex;
+    gap: 8px;
+}
+
+.mini-bottles img {
+    height: 60px;
+}
+
+/* Benefits */
+.benefits {
+    list-style: none;
+    padding-left: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.benefits li::before {
+    content: "✔";
+    color: #1db954;
+    margin-right: 8px;
 }
 
 
