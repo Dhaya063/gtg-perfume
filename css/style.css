@@ -25,7 +25,7 @@ body {
 .container {
     max-width: var(--container);
     margin: auto;
-     padding: 0 70px;
+    padding: 0 70px;
     /* padding: 0 24px; */
 }
 
@@ -111,9 +111,9 @@ body {
 }
 
 .hero-stats strong {
-     font-size: 56px;
+    font-size: 56px;
     font-weight: 800;
-     display: block;
+    display: block;
     background: linear-gradient(to bottom,
             rgba(3, 46, 21, 0.7),
             rgba(1, 102, 48, 0.5));
@@ -124,12 +124,12 @@ body {
 }
 
 .hero-stats span {
-     font-size: 14px;
+    font-size: 14px;
     color: var(--hero-stats-bottom);
 }
 
-.badge{
-    background:  linear-gradient(to bottom,
+.badge {
+    background: linear-gradient(to bottom,
             rgba(3, 46, 21, 0.7),
             rgba(1, 102, 48, 0.5));
     color: #fff;
@@ -164,46 +164,191 @@ body {
     gap: 60px;
 }
 
-.gallery {
-    background: #f5f5f5;
-    border-radius: var(--radius-md);
-    padding: 32px;
+.product-gallery {
+    max-width: 420px;
 }
 
-.gallery img{
-    border-radius: var(--radius-sm);
-    opacity: 0.6;
-    width: 80px;
-    height: 80px;   
+.gallery-wrapper {
+    position: relative;
+    background: linear-gradient(#f2f2f2, #e8e8e8);
+    border-radius: 16px;
+    /* padding: 40px 24px 56px; */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.main-image {
+    /* width: 220px; */
+    /* height: auto; */
+     width: 420px;
+    height: 600px;
     object-fit: cover;
+     border-radius: 16px;
+}
+
+.nav-btn {
+    position: absolute;
+    bottom: 16px;
+    width: 36px;
+    height: 36px;
+    border-radius: 50%;
+    border: 1px solid #999;
+    background: transparent;
+    cursor: pointer;
+    font-size: 20px;
+}
+
+.nav-btn.left {
+    left: 20px;
+}
+
+.nav-btn.right {
+    right: 20px;
+}
+
+.dots {
+    position: absolute;
+    bottom: 16px;
+    display: flex;
+    gap: 6px;
+}
+
+.dot {
+    width: 6px;
+    height: 6px;
+    border-radius: 50%;
+    background: #bbb;
+}
+
+.dot.active {
+    background: #000;
+}
+
+.thumb-grid {
+    margin-top: 16px;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 12px;
+}
+
+.thumb {
+    width: 100%;
+    height: 72px;
+    object-fit: cover;
+    border-radius: 12px;
+    opacity: 0.6;
     cursor: pointer;
 }
 
-.thumbnails img {
-    border-radius: var(--radius-sm);
-    opacity: 0.6;
-    width: 80px;
-    height: 80px;   
-    object-fit: cover;
-    cursor: pointer;
-}
-
-.thumbnails img.active {
+.thumb.active {
     opacity: 1;
-    outline: 2px solid var(--green);
+    outline: 2px solid #000;
 }
+
 
 /* ===== SUBSCRIPTIONS ===== */
-.subscription {
-    background: var(--green-light);
-    border-radius: var(--radius-md);
-    padding: 20px;
-    display: none;
+
+.product-header {
+  max-width: 520px;
+  color: #0f3d2e;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
 }
 
-.subscription.active {
-    display: block;
+.product-header h1 {
+  font-size: 40px;
+  font-weight: 700;
+  margin-bottom: 8px;
 }
+
+.rating {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  margin-bottom: 14px;
+}
+
+.rating i {
+  color: #1db954; /* green stars */
+  font-size: 16px;
+}
+
+.rating-text {
+  margin-left: 6px;
+  font-size: 15px;
+  color: #2b2b2b;
+}
+
+.description {
+  font-size: 16px;
+  line-height: 1.6;
+  color: #1f4d3a;
+}
+
+.subscription-group {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.single-group, .double-group{
+    border: 1px solid #ddd;
+}
+
+/* .radio-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  padding: 14px 16px;
+  cursor: pointer;
+  background: #fff;
+} */
+
+.radio-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 14px 16px;
+    cursor: pointer;
+    background: #fff;
+    position: relative; /* REQUIRED */
+}
+
+.radio-header::after {
+    content: "";
+    position: absolute;
+    left: 10px;
+    right: 10px;
+    bottom: 0;
+    height: 1px;
+    background-color: #919798;
+}
+
+
+.radio-header-title{
+    flex: 1;
+}
+
+.radio-header input {
+  margin-right: 10px;
+}
+
+.subscription-content {
+  /* background: #f3faf6;
+  border-radius: 12px; */
+  overflow: hidden;
+  max-height: 0;
+  padding: 0 16px;
+  transition: max-height 0.45s ease, padding 0.35s ease;
+}
+
+.subscription-content.active {
+  max-height: 1000px; /* enough for full UI */
+  padding: 16px;
+}
+
 
 /* ===== STATS ===== */
 .stats {

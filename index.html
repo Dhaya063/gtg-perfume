@@ -10,7 +10,9 @@
   <!-- Font CDN -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap" rel="stylesheet">
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap"
+    rel="stylesheet">
   <!-- Custom CSS -->
   <link rel="stylesheet" href="css/style.css">
   <link rel="stylesheet" href="css/responsive.css">
@@ -49,7 +51,8 @@
     <section class="hero">
       <div class="container hero-grid">
         <div class="hero-text">
-          <span class="badge"><i class="fa-solid fa-award" style="margin-right:5px; color: #ffffff;"></i>Awarded the best perfume in the world</span>
+          <span class="badge"><i class="fa-solid fa-award" style="margin-right:5px; color: #ffffff;"></i>Awarded the
+            best perfume in the world</span>
           <h1>Live your best life.</h1>
 
           <div class="hero-stats">
@@ -72,46 +75,90 @@
     <div class="container product-grid">
 
       <!-- Gallery -->
-      <div class="gallery">
-        <img id="mainImage" src="assets/images/slideshow1.png" alt="">
-        <div class="gallery-controls">
-          <button id="prev">‹</button>
-          <button id="next">›</button>
+      <div class="product-gallery">
+        <div class="gallery-wrapper">
+
+          <button class="nav-btn left" id="prev">&#10094;</button>
+
+          <img id="mainImage" src="assets/images/slideshow1.png" class="main-image" />
+
+          <button class="nav-btn right" id="next">&#10095;</button>
+
+          <div class="dots">
+            <span class="dot active"></span>
+            <span class="dot"></span>
+            <span class="dot"></span>
+            <span class="dot"></span>
+          </div>
         </div>
-        <div class="thumbnails">
-          <img src="assets/images/slideshow2.jpg" data-index="0">
-          <img src="assets/images/slideshow3.jpg" data-index="1">
-          <img src="assets/images/slideshow4.jpg" data-index="2">
-            <img src="assets/images/slideshow5.jpg" data-index="3">
+
+        <div class="thumb-grid">
+          <img src="assets/images/slideshow1.png" class="thumb active" data-index="0">
+          <img src="assets/images/slideshow2.jpg" class="thumb" data-index="1">
+          <img src="assets/images/slideshow3.jpg" class="thumb" data-index="2">
+          <img src="assets/images/slideshow4.jpg" class="thumb" data-index="3">
+          <img src="assets/images/slideshow5.jpg" class="thumb" data-index="4">
         </div>
       </div>
+
 
       <!-- Options -->
       <div class="details">
-        <h2>GTG Perfumes</h2>
+        <div class="product-header">
+          <h1>GTG Perfumes</h1>
 
-        <div class="option">
-          <p>Fragrance</p>
-          <label><input type="radio" name="fragrance" value="original" checked> Original</label>
-          <label><input type="radio" name="fragrance" value="floral"> Floral</label>
-          <label><input type="radio" name="fragrance" value="citrus"> Citrus</label>
+          <div class="rating">
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <span class="rating-text">4.7 (999+ reviews)</span>
+          </div>
+
+          <p class="description">
+            Experience the timeless allure backed by modern artistry, captured in every
+            bottle of our fragrance. Crafted for those who seek to elevate their essence
+            with purpose and sophistication.
+          </p>
         </div>
 
-        <div class="option">
-          <p>Purchase Type</p>
-          <label><input type="radio" name="plan" value="single" checked> Single</label>
-          <label><input type="radio" name="plan" value="double"> Double</label>
-          <label><input type="radio" name="plan" value="gift"> Gift</label>
+        <div class="subscription-group">
+
+          <!-- SINGLE -->
+          <div class="single-group">
+            <label class="radio-header">
+              <input type="radio" name="plan" value="single" checked>
+              <span class="radio-header-title">Single Subscription</span>
+              <span class="price">$99.99</span>
+            </label>
+
+            <div class="subscription-content active" data-plan="single">
+              <!-- Single subscription design goes here -->
+              <p>Single subscription UI content</p>
+            </div>
+          </div>
+
+
+          <!-- DOUBLE -->
+          <div class="double-group">
+            <label class="radio-header">
+              <input type="radio" name="plan" value="double">
+              <span class="radio-header-title">Double Subscription</span>
+              <span class="price">$169.99</span>
+            </label>
+
+            <div class="subscription-content" data-plan="double">
+              <!-- Double subscription design goes here -->
+              <p>Double subscription UI content</p>
+            </div>
+          </div>
+
         </div>
 
-        <div class="subscriptions">
-          <div class="subscription active" data-plan="single">Single Subscription Details</div>
-          <div class="subscription" data-plan="double">Double Subscription Details</div>
-          <div class="subscription" data-plan="gift">Gift Subscription Details</div>
-        </div>
-
-        <a id="addToCart" href="#" class="btn">Add to Cart</a>
+        <a class="btn">Add to Cart</a>
       </div>
+
 
     </div>
   </section>
