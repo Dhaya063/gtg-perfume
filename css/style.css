@@ -160,9 +160,15 @@ body {
 
 .product-grid {
     display: grid;
-    grid-template-columns: 520px 1fr;
+    /* grid-template-columns: 520px 1fr; */
+    grid-template-columns: 50% 1fr;
     gap: 60px;
 }
+
+.product-grid > * {
+  min-width: 0;
+}
+
 
 .product-gallery {
     max-width: 420px;
@@ -897,7 +903,7 @@ body {
 
 /* ===== Meedia Queries =====  */
 
-@media (max-width: 992px) {
+/* @media (max-width: 992px) {
     .footer-details {
         grid-template-columns: 1fr 1fr;
         gap: 32px;
@@ -948,4 +954,216 @@ body {
     .newsletter-form button {
         width: 100%;
     }
+} */
+
+@media (max-width: 1200px) {
+  .container {
+    padding: 0 40px;
+  }
+
+  .product-grid {
+    grid-template-columns: 420px 1fr;
+    gap: 40px;
+  }
+
+  .collection-grid {
+    gap: 40px;
+  }
+}
+
+@media (max-width: 992px) {
+
+  /* HERO */
+  .hero-grid {
+    grid-template-columns: 1fr;
+    text-align: center;
+  }
+
+  .hero-stats {
+    justify-content: center;
+  }
+
+  /* PRODUCT */
+  .product-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .product-gallery {
+    margin: 0 auto;
+  }
+
+  /* SUBSCRIPTIONS */
+  .fragrance-options {
+    flex-wrap: wrap;
+  }
+
+  /* COLLECTION */
+  .collection-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .collection-image {
+    height: auto;
+    margin-top: 24px;
+  }
+
+  .collection-image img {
+    height: auto;
+  }
+
+  /* COMPARISON */
+  .row {
+    grid-template-columns: 180px repeat(4, 1fr);
+  }
+
+  /* FOOTER */
+  .footer-details {
+    grid-template-columns: 1fr 1fr;
+    gap: 32px;
+  }
+}
+
+@media (max-width: 768px) {
+
+  /* HEADER */
+  .hamburger {
+    display: block;
+  }
+
+  .nav {
+    position: absolute;
+    top: 72px;
+    left: 0;
+    width: 100%;
+    background: #fff;
+    transform: translateY(-120%);
+    transition: 0.4s ease;
+  }
+
+  .nav.active {
+    transform: translateY(0);
+  }
+
+  .nav ul {
+    flex-direction: column;
+    padding: 24px;
+  }
+
+  /* HERO */
+  .hero {
+    padding: 120px 0 60px;
+  }
+
+  .hero h1 {
+    font-size: 30px;
+  }
+
+  .hero-stats strong {
+    font-size: 42px;
+  }
+
+  /* STATS */
+  .stats-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 24px;
+  }
+
+  /* COMPARISON (horizontal scroll) */
+  .comparison-table {
+    overflow-x: auto;
+  }
+
+  .comparison-table .row {
+    min-width: 720px;
+  }
+}
+
+@media (max-width: 600px) {
+
+  .container {
+    padding: 0 20px;
+  }
+
+  /* HERO */
+  .hero h1 {
+    font-size: 26px;
+  }
+
+  /* PRODUCT */
+  .main-image {
+    width: 100%;
+    height: auto;
+  }
+
+  .thumb-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  /* SUBSCRIPTIONS */
+  .fragrance-card {
+    width: 100%;
+    max-width: 260px;
+    margin: auto;
+  }
+
+  .included-boxes {
+    flex-direction: column;
+  }
+
+  /* COLLECTION */
+  .accordion-header {
+    font-size: 15px;
+  }
+
+  /* FOOTER */
+  .footer-grid {
+    gap: 24px;
+  }
+
+  .footer-details {
+    grid-template-columns: 1fr;
+    gap: 24px;
+  }
+
+  .footer-links {
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .newsletter-form {
+    flex-direction: column;
+  }
+
+  .newsletter-form button {
+    width: 100%;
+  }
+
+  .footer-brand h3 {
+    text-align: center;
+  }
+}
+
+@media (max-width: 400px) {
+
+  /* HERO */
+  .hero-stats {
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .hero-stats strong {
+    font-size: 36px;
+  }
+
+  /* STATS */
+  .stat-number {
+    font-size: 30px;
+  }
+
+  /* BUTTONS */
+  .btn,
+  .cta-btn {
+    width: 100%;
+    text-align: center;
+  }
 }
