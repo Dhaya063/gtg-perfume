@@ -1,5 +1,11 @@
+/* =========== Gallery Slide Show =========== */
+
 const images = [
   "assets/images/slideshow1.png",
+  "assets/images/slideshow2.jpg",
+  "assets/images/slideshow3.jpg",
+  "assets/images/slideshow4.jpg",
+   "assets/images/slideshow5.jpg",
   "assets/images/slideshow2.jpg",
   "assets/images/slideshow3.jpg",
   "assets/images/slideshow4.jpg",
@@ -40,7 +46,7 @@ thumbs.forEach(thumb => {
 });
 
 
-
+/* =========== Radio Buttons =========== */
 const radios = document.querySelectorAll('input[name="plan"]');
 const contents = document.querySelectorAll('.subscription-content');
 
