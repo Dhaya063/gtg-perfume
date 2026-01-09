@@ -792,6 +792,14 @@ body {
     text-decoration: underline;
 }
 
+#newsletterMessage {
+    margin-top: 6px;
+    font-size: 12px;
+    min-height: 16px;
+    color: white;
+}
+
+
 /* Bottom line */
 .footer-bottom {
     margin-top: 50px;

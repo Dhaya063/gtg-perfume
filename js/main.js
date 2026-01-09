@@ -75,3 +75,56 @@ addToCartBtn.addEventListener("click", () => {
   // Uncomment when ready to redirect
   window.location.href = cartLink;
 });
+
+
+// ===== Newsletter Email Validation =====
+const emailInput = document.getElementById("newsletterEmail");
+const submitBtn = document.getElementById("newsletterSubmit");
+const messageBox = document.getElementById("newsletterMessage");
+
+let messageTimeout; // 🔑 shared timeout controller
+
+function showMessage(text, color) {
+  clearTimeout(messageTimeout); // prevent overlap
+  messageBox.textContent = text;
+  messageBox.style.color = color;
+
+  // Auto-hide after 5 seconds
+  messageTimeout = setTimeout(() => {
+    messageBox.textContent = "";
+  }, 5000);
+}
+
+submitBtn.addEventListener("click", function (e) {
+  e.preventDefault();
+
+  const email = emailInput.value.trim();
+  const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+
+  // Validation
+  if (!email) {
+    showMessage("Please enter your email address.", "#ffb4b4");
+    return;
+  }
+
+  if (!emailRegex.test(email)) {
+    showMessage("Please enter a valid email address.", "#ffb4b4");
+    return;
+  }
+
+  // Simulate API call
+  submitBtn.disabled = true;
+  submitBtn.textContent = "Subscribing...";
+
+  setTimeout(() => {
+    showMessage(
+      "Thank you for subscribing! Please check your inbox.",
+      "#a8f0c6"
+    );
+
+    emailInput.value = "";
+    submitBtn.textContent = "Subscribe";
+    submitBtn.disabled = false;
+  }, 1200);
+});
+
