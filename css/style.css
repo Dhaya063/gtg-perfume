@@ -165,8 +165,8 @@ body {
     gap: 60px;
 }
 
-.product-grid > * {
-  min-width: 0;
+.product-grid>* {
+    min-width: 0;
 }
 
 
@@ -901,17 +901,100 @@ body {
     transform: rotate(-45deg) translate(6px, -6px);
 }
 
+/* Base button interaction */
+.btn,
+.cta-btn,
+.add-cart-btn,
+.newsletter-form button {
+    cursor: pointer;
+    transition:
+        transform 0.15s ease,
+        box-shadow 0.15s ease,
+        opacity 0.15s ease;
+}
+
+.btn:hover,
+.cta-btn:hover,
+.add-cart-btn:hover,
+.newsletter-form button:hover {
+    transform: translateY(-1px);
+    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.15);
+}
+
+
 /* ===== Meedia Queries =====  */
 
-/* @media (max-width: 992px) {
+@media (max-width: 1200px) {
+    .container {
+        padding: 0 40px;
+    }
+
+    .product-grid {
+        grid-template-columns: 420px 1fr;
+        gap: 40px;
+    }
+
+    .collection-grid {
+        gap: 40px;
+    }
+}
+
+@media (max-width: 992px) {
+
+    /* HERO */
+    .hero-grid {
+        grid-template-columns: 1fr;
+        text-align: center;
+    }
+
+    .hero-stats {
+        justify-content: center;
+    }
+
+    /* PRODUCT */
+    .product-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .product-gallery {
+        margin: 0 auto;
+    }
+
+    /* SUBSCRIPTIONS */
+    .fragrance-options {
+        flex-wrap: wrap;
+    }
+
+    /* COLLECTION */
+    .collection-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .collection-image {
+        height: auto;
+        margin-top: 24px;
+        margin-bottom: 40px;
+    }
+
+    .collection-image img {
+        height: auto;
+    }
+
+    /* COMPARISON */
+    .row {
+        grid-template-columns: 180px repeat(4, 1fr);
+    }
+
+    /* FOOTER */
     .footer-details {
         grid-template-columns: 1fr 1fr;
         gap: 32px;
     }
 }
 
-
 @media (max-width: 768px) {
+
+    /* HEADER */
     .hamburger {
         display: block;
     }
@@ -921,7 +1004,10 @@ body {
         top: 72px;
         left: 0;
         width: 100%;
-        background: white;
+        background: #c3ddec;
+        /* background: linear-gradient(to bottom,
+                rgba(3, 46, 21, 0.7),
+                rgba(1, 102, 48, 0.5)); */
         transform: translateY(-120%);
         transition: 0.4s ease;
     }
@@ -935,16 +1021,115 @@ body {
         padding: 24px;
     }
 
+    /* ===== BG IMAGE FIX ===== */
+    .bg-image {
+        height: auto;
+        min-height: 520px;
+        background-position: center top;
+    }
+
+    /* ===== HERO ALIGNMENT ===== */
+    .hero {
+        padding: 110px 0 50px;
+        display: flex;
+        align-items: center;
+    }
+
+    .hero-grid {
+        grid-template-columns: 1fr;
+        margin: 0;
+        align-items: center;
+        text-align: center;
+    }
+
+    .hero-text {
+        max-width: 520px;
+        margin: 0 auto;
+    }
+
+    /* ===== TYPOGRAPHY SCALE ===== */
+    .hero h1 {
+        font-size: 28px;
+        line-height: 1.2;
+    }
+
+    .hero-stats {
+        justify-content: center;
+        gap: 24px;
+    }
+
+    .hero-stats strong {
+        font-size: 40px;
+    }
+
+    /* STATS */
     .stats-grid {
         grid-template-columns: repeat(2, 1fr);
         gap: 24px;
     }
+
+    /* COMPARISON (horizontal scroll) */
+    .comparison-table {
+        overflow-x: auto;
+    }
+
+    .comparison-table .row {
+        min-width: 720px;
+    }
 }
 
-
 @media (max-width: 600px) {
+
+    .container {
+        padding: 0 20px;
+        margin: auto;
+
+    }
+
+    /* HERO */
+    .hero h1 {
+        font-size: 26px;
+    }
+
+    /* PRODUCT */
+    .main-image {
+        width: 100%;
+        /* height: auto; */
+    }
+
+    .thumb-grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    /* SUBSCRIPTIONS */
+    .fragrance-card {
+        width: 100%;
+        max-width: 260px;
+        margin: auto;
+    }
+
+    .included-boxes {
+        flex-direction: column;
+    }
+
+    /* COLLECTION */
+    .accordion-header {
+        font-size: 15px;
+    }
+
+    /* FOOTER */
+    .footer-grid {
+        gap: 24px;
+    }
+
     .footer-details {
         grid-template-columns: 1fr;
+        gap: 24px;
+    }
+
+    .footer-links {
+        flex-direction: column;
+        gap: 20px;
     }
 
     .newsletter-form {
@@ -954,216 +1139,67 @@ body {
     .newsletter-form button {
         width: 100%;
     }
-} */
 
-@media (max-width: 1200px) {
-  .container {
-    padding: 0 40px;
-  }
-
-  .product-grid {
-    grid-template-columns: 420px 1fr;
-    gap: 40px;
-  }
-
-  .collection-grid {
-    gap: 40px;
-  }
-}
-
-@media (max-width: 992px) {
-
-  /* HERO */
-  .hero-grid {
-    grid-template-columns: 1fr;
-    text-align: center;
-  }
-
-  .hero-stats {
-    justify-content: center;
-  }
-
-  /* PRODUCT */
-  .product-grid {
-    grid-template-columns: 1fr;
-  }
-
-  .product-gallery {
-    margin: 0 auto;
-  }
-
-  /* SUBSCRIPTIONS */
-  .fragrance-options {
-    flex-wrap: wrap;
-  }
-
-  /* COLLECTION */
-  .collection-grid {
-    grid-template-columns: 1fr;
-  }
-
-  .collection-image {
-    height: auto;
-    margin-top: 24px;
-  }
-
-  .collection-image img {
-    height: auto;
-  }
-
-  /* COMPARISON */
-  .row {
-    grid-template-columns: 180px repeat(4, 1fr);
-  }
-
-  /* FOOTER */
-  .footer-details {
-    grid-template-columns: 1fr 1fr;
-    gap: 32px;
-  }
-}
-
-@media (max-width: 768px) {
-
-  /* HEADER */
-  .hamburger {
-    display: block;
-  }
-
-  .nav {
-    position: absolute;
-    top: 72px;
-    left: 0;
-    width: 100%;
-    background: #fff;
-    transform: translateY(-120%);
-    transition: 0.4s ease;
-  }
-
-  .nav.active {
-    transform: translateY(0);
-  }
-
-  .nav ul {
-    flex-direction: column;
-    padding: 24px;
-  }
-
-  /* HERO */
-  .hero {
-    padding: 120px 0 60px;
-  }
-
-  .hero h1 {
-    font-size: 30px;
-  }
-
-  .hero-stats strong {
-    font-size: 42px;
-  }
-
-  /* STATS */
-  .stats-grid {
-    grid-template-columns: repeat(2, 1fr);
-    gap: 24px;
-  }
-
-  /* COMPARISON (horizontal scroll) */
-  .comparison-table {
-    overflow-x: auto;
-  }
-
-  .comparison-table .row {
-    min-width: 720px;
-  }
-}
-
-@media (max-width: 600px) {
-
-  .container {
-    padding: 0 20px;
-  }
-
-  /* HERO */
-  .hero h1 {
-    font-size: 26px;
-  }
-
-  /* PRODUCT */
-  .main-image {
-    width: 100%;
-    height: auto;
-  }
-
-  .thumb-grid {
-    grid-template-columns: repeat(3, 1fr);
-  }
-
-  /* SUBSCRIPTIONS */
-  .fragrance-card {
-    width: 100%;
-    max-width: 260px;
-    margin: auto;
-  }
-
-  .included-boxes {
-    flex-direction: column;
-  }
-
-  /* COLLECTION */
-  .accordion-header {
-    font-size: 15px;
-  }
-
-  /* FOOTER */
-  .footer-grid {
-    gap: 24px;
-  }
-
-  .footer-details {
-    grid-template-columns: 1fr;
-    gap: 24px;
-  }
-
-  .footer-links {
-    flex-direction: column;
-    gap: 20px;
-  }
-
-  .newsletter-form {
-    flex-direction: column;
-  }
-
-  .newsletter-form button {
-    width: 100%;
-  }
-
-  .footer-brand h3 {
-    text-align: center;
-  }
+    .footer-brand h3 {
+        text-align: center;
+    }
 }
 
 @media (max-width: 400px) {
 
-  /* HERO */
-  .hero-stats {
-    flex-direction: column;
-    gap: 20px;
-  }
+    /* HERO */
+    .bg-image {
+        min-height: 480px;
+        background-position: center 15%;
+    }
 
-  .hero-stats strong {
-    font-size: 36px;
-  }
+    /* Background image */
+    .bg-image {
+        min-height: 460px;
+        background-position: center top;
+    }
 
-  /* STATS */
-  .stat-number {
-    font-size: 30px;
-  }
 
-  /* BUTTONS */
-  .btn,
-  .cta-btn {
-    width: 100%;
-    text-align: center;
-  }
+    .hero {
+        padding: 100px 0 40px;
+    }
+
+    .hero h1 {
+        font-size: 22px;
+        line-height: 1.2;
+    }
+
+    .hero-stats strong {
+        font-size: 30px;
+    }
+
+    .hero-stats span {
+        font-size: 12px;
+    }
+
+    .badge {
+        font-size: 10px;
+        padding: 5px 10px;
+    }
+
+    .hero-stats {
+        /* flex-direction: column; */
+        gap: 18px;
+    }
+
+    .hero-stats strong {
+        font-size: 36px;
+    }
+
+    /* STATS */
+    .stat-number {
+        font-size: 30px;
+    }
+
+    /* BUTTONS */
+    .btn,
+    .cta-btn {
+        /* width: 100%; */
+        text-align: center;
+    }
 }
